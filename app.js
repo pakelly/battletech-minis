@@ -1,6 +1,6 @@
 /* BattleTech Mini Collection App v1.5 */
-const APP_VERSION = 'v2.0';
-const DEPLOY_TIME = '20260905.1733';
+const APP_VERSION = 'v2.1';
+const DEPLOY_TIME = '20261214.2100';
 
 let allMechs = [];
 
@@ -93,7 +93,6 @@ function renderCards(mechs, baseQuery) {
     cardGrid.innerHTML = mechs.map(mech => {
         const id = getMechId(mech);
         const imgSrc = mech.imageUrl || '';
-        const imgFallback = mech.imageFile || '';
         const isExactBaseMatch = baseQuery && String(mech.baseNumber || '') === baseQuery;
         const sourceLabel = mech.source || '';
 
