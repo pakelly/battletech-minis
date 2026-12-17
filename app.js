@@ -1,6 +1,6 @@
 /* BattleTech Mini Collection App v1.5 */
 const APP_VERSION = 'v2.1';
-const DEPLOY_TIME = '20261214.2116';
+const DEPLOY_TIME = '20261217.0535';
 
 let allMechs = [];
 
